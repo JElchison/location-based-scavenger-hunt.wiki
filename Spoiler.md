@@ -1,0 +1,3 @@
+The game is rigged to always have the Grinch win. He will gain points steadily with passing time (that's why the game needs to know the estimated UTC time when the game will be over). Also, he gains points with all incorrect answers. Even if a single user answers all questions correctly, he/she will still have less points than the Grinch at the estimated game-end time.
+
+For a human to win, someone must play the martyr and donate points to the Grinch. Doing so will actually remove points from the Grinch, causing the next human in line to win.
